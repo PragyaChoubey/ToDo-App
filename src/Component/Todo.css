@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.todo-container{
+    display: grid;
+    place-content: center;
+    margin-top: 5rem;
+}
+form{
+    display: flex;
+    /* gap: 0.1rem; */
+}
+.todo-input{
+    height: 2rem;
+    width: 15rem;
+    /* border: none; */
+    border-radius: 0.5rem;
+}
+.todo-btn{
+    height: 2rem;
+    width: 5rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color:black;
+    color: white;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+h1{
+    margin-left: 5rem;
+    font-size: 2rem;
+}
+h2{
+    margin-left: 2rem;
+    font-size: 1.5rem;
+}
+.myUnOderList li{
+    height: 3rem;
+    width: 15rem;
+    background-color:rgb(225, 215, 215);
+    border-radius: 1rem;
+    padding-left: 1rem;
+    padding-top: 0.5rem;
+    margin-top: 1rem;
+    
+
+}
+button{
+    height: 1.5rem;
+    width: 2rem;
+    border-radius: 1rem;
+    margin-left: 1rem;
+    border: none;
+    background-color:black;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.myUnOderList ul{
+    margin-top: 1rem;
+    
+}
+.clear-btn{
+    height: 2rem;
+    width: 5rem;
+    margin-top: 1rem;
+    margin-left: 4rem;
+    cursor: pointer;
+    background-color: red;
+}
+.checkList{
+    text-decoration: line-through;
+}
+.notCheckList{
+    text-decoration: none;
+}
